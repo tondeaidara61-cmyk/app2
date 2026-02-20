@@ -1,0 +1,272 @@
+/* === RESET ET BASE === */
+* {
+     box-sizing: border-box;
+}
+
+body {
+     margin: 0;
+     padding: 0;
+     background-attachment: fixed;
+     background-image: url(i5.jpg);
+     background-position: center;
+     background-repeat: no-repeat;
+     background-size: cover;
+     min-height: 100vh;
+}
+
+/* === LIENS === */
+a {
+     font-size: 1.25rem;
+     /* 20px */
+     color: #750879;
+     text-decoration: none;
+}
+
+a:hover {
+     text-decoration: underline;
+}
+
+/* === MESSAGES === */
+#erreur {
+     color: red;
+     background-color: rgba(240, 61, 61, 0.1);
+     font-size: 0.95rem;
+     /* 15px */
+     padding: 10px;
+     border-radius: 5px;
+     margin: 10px 0;
+}
+
+#succes {
+     color: rgb(61, 233, 18);
+     background-color: rgba(11, 243, 69, 0.2);
+     font-size: 0.95rem;
+     /* 15px */
+     padding: 10px;
+     border-radius: 5px;
+     margin: 10px 0;
+}
+
+/* === SECTION ACCUEIL === */
+#section2 {
+     text-align: center;
+     width: 90%;
+     max-width: 600px;
+     margin: 10px auto;
+     background-color: rgba(177, 171, 171, 0.3);
+     backdrop-filter: blur(4px);
+     padding: 20px;
+     border-radius: 10px;
+}
+
+#deconnexion {
+     color: #a564e2;
+     font-size: 1.1rem;
+     cursor: pointer;
+}
+
+/* === SECTION FORMULAIRE === */
+#section1 {
+     text-align: center;
+     width: 90%;
+     max-width: 600px;
+     margin: 100px auto 20px;
+     background-color: rgba(177, 171, 171, 0.3);
+     backdrop-filter: blur(4px);
+     padding: 30px 20px;
+     border-radius: 10px;
+}
+
+/* === TITRES === */
+h1 {
+     margin: 0 0 20px 0;
+     background-color: rgba(177, 171, 171, 0.5);
+     backdrop-filter: blur(10px);
+     font-size: 2.2rem;
+     /* 35px */
+     color: #f5f0f0;
+     padding: 15px;
+     border-radius: 5px;
+}
+
+/* === LABELS === */
+label {
+     font-size: 1.3rem;
+     /* 21px */
+     color: #fcf7f7;
+     display: block;
+     margin-bottom: 8px;
+     text-align: left;
+     padding-left: 10%;
+}
+
+/* === INPUTS === */
+input {
+     width: 80%;
+     max-width: 400px;
+     padding: 12px;
+     border: 1px solid rgb(255, 255, 255);
+     border-radius: 5px;
+     font-size: 1rem;
+     background-color: rgba(255, 255, 255, 0.9);
+     margin-bottom: 10px;
+}
+
+input:focus {
+     outline: none;
+     border: 2px solid #a564e2;
+     background-color: white;
+}
+
+/* === BOUTONS === */
+button {
+     width: 50%;
+     max-width: 200px;
+     min-width: 120px;
+     padding: 12px;
+     border: 1px solid rgb(248, 246, 246);
+     background-color: rgba(34, 33, 33, 0.5);
+     color: #fffbfb;
+     font-size: 1rem;
+     border-radius: 5px;
+     cursor: pointer;
+     transition: all 0.3s ease;
+}
+
+button:hover {
+     background-color: rgba(34, 33, 33, 0.8);
+     transform: scale(1.05);
+     border-color: #a564e2;
+}
+
+/* === RESPONSIVE TABLETTE === */
+@media (max-width: 768px) {
+
+     #section1,
+     #section2 {
+          width: 85%;
+          margin-top: 50px;
+          padding: 25px 15px;
+     }
+
+     h1 {
+          font-size: 1.8rem;
+          /* 29px */
+          padding: 12px;
+     }
+
+     label {
+          font-size: 1.1rem;
+          /* 18px */
+          padding-left: 5%;
+     }
+
+     input {
+          width: 90%;
+          padding: 10px;
+     }
+
+     button {
+          width: 60%;
+          padding: 10px;
+     }
+
+     a {
+          font-size: 1.1rem;
+     }
+}
+
+/* === RESPONSIVE MOBILE === */
+@media (max-width: 480px) {
+
+     #section1,
+     #section2 {
+          width: 95%;
+          margin-top: 30px;
+          padding: 20px 10px;
+     }
+
+     h1 {
+          font-size: 1.5rem;
+          /* 24px */
+          padding: 10px;
+          margin-bottom: 15px;
+     }
+
+     label {
+          font-size: 1rem;
+          /* 16px */
+          padding-left: 5%;
+          text-align: center;
+     }
+
+     input {
+          width: 95%;
+          padding: 10px;
+          font-size: 0.95rem;
+     }
+
+     button {
+          width: 70%;
+          max-width: none;
+          padding: 12px;
+          font-size: 0.95rem;
+     }
+
+     a {
+          font-size: 1rem;
+     }
+
+     #erreur,
+     #succes {
+          font-size: 0.85rem;
+          padding: 8px;
+     }
+}
+
+/* === TRÈS PETIT MOBILE === */
+@media (max-width: 360px) {
+
+     #section1,
+     #section2 {
+          width: 98%;
+          padding: 15px 8px;
+     }
+
+     h1 {
+          font-size: 1.3rem;
+          /* 21px */
+     }
+
+     label {
+          font-size: 0.9rem;
+     }
+
+     input {
+          width: 98%;
+          font-size: 0.9rem;
+     }
+
+     button {
+          width: 80%;
+          font-size: 0.9rem;
+     }
+}
+
+/* === LANDSCAPE (PAYSAGE) MOBILE === */
+@media (max-width: 768px) and (orientation: landscape) {
+     #section1 {
+          margin-top: 20px;
+          padding: 15px;
+     }
+
+     h1 {
+          font-size: 1.4rem;
+          padding: 8px;
+     }
+
+     input,
+     button {
+          padding: 8px;
+     }
+}

@@ -1,0 +1,100 @@
+body {
+     background-attachment: fixed;
+     background-image: url(i5.jpg);
+     background-position: center;
+     background-repeat: no-repeat;
+     background-size: cover;
+}
+
+a {
+     font-size: 20px;
+     color: #750879;
+}
+
+#erreur {
+     color: red;
+     background-color: rgba(240, 61, 61, 0.1);
+     font-size: 15px;
+     position: relative;
+     bottom: 10px;
+}
+
+#succes {
+     color: rgb(61, 233, 18);
+     background-color: rgba(11, 243, 69, 0.2);
+     font-size: 15px;
+     position: relative;
+     bottom: 10px;
+}
+
+#section2 {
+     text-align: center;
+     width: 40%;
+     margin: 0 auto;
+     background-color: rgba(177, 171, 171, 0.3);
+
+     backdrop-filter: blur(4px);
+     padding-top: 1%;
+     padding-bottom: 0.5%;
+     position: relative;
+     top: 10px;
+}
+
+#deconnexion {
+     color: #a564e2;
+}
+
+#section1 {
+     text-align: center;
+     width: 40%;
+     margin: 0 auto;
+     background-color: rgba(177, 171, 171, 0.3);
+
+     backdrop-filter: blur(4px);
+     padding-top: 1%;
+     padding-bottom: 2%;
+     position: relative;
+     top: 100px;
+
+
+}
+
+h1 {
+     position: relative;
+     bottom: 15px;
+     background-color: rgba(177, 171, 171, 0.5);
+     backdrop-filter: blur(10px);
+     font-size: 35px;
+     color: #f5f0f0;
+
+}
+
+label {
+     font-size: 21px;
+     position: relative;
+     bottom: 4px;
+     color: #fcf7f7;
+}
+
+input {
+     width: 50%;
+     border: 1px solid;
+     border-color: rgb(255, 255, 255);
+}
+
+button {
+     width: 23%;
+     border: 1px solid beige;
+     height: 27px;
+     background-color: rgb(0, 0, 0);
+     background-color: rgb(34, 33, 33, 0.5);
+     color: #fffbfb;
+     border-color: rgb(248, 246, 246);
+}
+
+button:hover {
+     width: 25%;
+     height: 29px;
+     background-color: rgb(34, 33, 33, 0.1);
+
+}
